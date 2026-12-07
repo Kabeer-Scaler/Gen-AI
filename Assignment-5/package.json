@@ -1,0 +1,19 @@
+{
+  "name": "ai-smart-expense-assistant",
+  "version": "1.0.0",
+  "description": "Assignment 05 - AI Smart Expense Assistant using Express, LangChain createAgent, ChatGoogle, and Zod tools",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@langchain/google": "latest",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "latest",
+    "zod": "^3.24.2"
+  }
+}
