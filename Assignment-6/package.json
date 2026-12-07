@@ -1,0 +1,20 @@
+{
+  "name": "ai-shopping-advisor-agent",
+  "version": "1.0.0",
+  "description": "Assignment 06 - AI Shopping Advisor and Market Comparison Agent using Express, LangChain createAgent, ChatGoogle, TavilySearch, and Zod tools",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@langchain/google": "latest",
+    "@langchain/tavily": "latest",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "latest",
+    "zod": "^3.24.2"
+  }
+}
