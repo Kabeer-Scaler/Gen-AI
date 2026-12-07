@@ -1,0 +1,19 @@
+{
+  "name": "ai-university-helpdesk-agent",
+  "version": "1.0.0",
+  "description": "Assignment 04 - AI University Helpdesk Agent using Express, LangChain createAgent, ChatGoogle, and a Zod-validated custom tool",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@langchain/google": "latest",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "latest",
+    "zod": "^3.24.2"
+  }
+}
