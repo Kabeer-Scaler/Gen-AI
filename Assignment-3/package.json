@@ -1,0 +1,19 @@
+{
+  "name": "ai-career-research-assistant",
+  "version": "1.0.0",
+  "description": "Assignment 03 - AI Career Research Assistant using LangChain createAgent, ChatGoogle, and TavilySearch",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@langchain/google": "latest",
+    "@langchain/tavily": "latest",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "langchain": "latest"
+  }
+}
