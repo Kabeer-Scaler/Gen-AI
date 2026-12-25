@@ -1,0 +1,15 @@
+export class AppError extends Error {
+  constructor(statusCode, message, code = "APP_ERROR") {
+    super(message);
+    this.name = "AppError";
+    this.statusCode = statusCode;
+    this.code = code;
+  }
+}
+
+export class ProviderError extends AppError {
+  constructor(message = "AI model failed to produce a valid response.") {
+    super(502, message, "PROVIDER_ERROR");
+    this.name = "ProviderError";
+  }
+}

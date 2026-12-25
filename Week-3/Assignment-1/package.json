@@ -1,0 +1,19 @@
+{
+  "name": "memory-enabled-coding-tutor",
+  "version": "1.0.0",
+  "description": "Week 3 Assignment 01 - Memory-Enabled Coding Tutor (Stateless -> Global Array -> Map)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "trace": "node src/scripts/stageTrace.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@langchain/google": "latest",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
