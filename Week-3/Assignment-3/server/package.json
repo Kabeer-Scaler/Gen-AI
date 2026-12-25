@@ -1,0 +1,19 @@
+{
+  "name": "persistent-ai-conversation-history-server",
+  "version": "1.0.0",
+  "description": "Week 3 Assignment 03 - Persistent AI Conversation History (MongoDB-backed)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@langchain/google": "latest",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.12.1"
+  }
+}
